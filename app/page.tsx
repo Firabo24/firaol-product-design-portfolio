@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowRight, ArrowUpRight, Github, Linkedin, MoveUpRight } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, Code2, MoveUpRight } from "lucide-react";
 
 const focusAreas = [
   {
@@ -116,7 +116,7 @@ export default function Home() {
 
         <section id="contact" className="scroll-mt-10 mb-10 rounded-[2rem] border border-[#C6A15B]/25 bg-gradient-to-br from-[#C6A15B]/[.11] to-transparent p-8 sm:p-12">
           <p className="text-xs uppercase tracking-[.3em] text-[#D8BC78]">Contact</p>
-          <div className="mt-5 flex flex-col justify-between gap-8 md:flex-row md:items-end"><div><h2 className="max-w-2xl text-3xl font-semibold leading-tight text-white sm:text-4xl">Have a meaningful problem worth building around?</h2><p className="mt-4 max-w-xl text-sm leading-7 text-white/50">I’m open to thoughtful conversations, collaborations, and opportunities across product, software, and responsible AI.</p></div><div className="flex flex-wrap gap-3"><a href="https://github.com/Firabo24" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#C6A15B] px-5 py-3 text-sm font-semibold text-[#090A09] transition hover:bg-[#D8BC78]"><Github size={16} /> GitHub</a><a href="https://www.linkedin.com/in/firaolworku" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-3 text-sm text-white/80 transition hover:border-white/50"><Linkedin size={16} /> LinkedIn</a></div></div>
+          <div className="mt-5 flex flex-col justify-between gap-8 md:flex-row md:items-end"><div><h2 className="max-w-2xl text-3xl font-semibold leading-tight text-white sm:text-4xl">Have a meaningful problem worth building around?</h2><p className="mt-4 max-w-xl text-sm leading-7 text-white/50">I’m open to thoughtful conversations, collaborations, and opportunities across product, software, and responsible AI.</p></div><div className="flex flex-wrap gap-3"><a href="https://github.com/Firabo24" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#C6A15B] px-5 py-3 text-sm font-semibold text-[#090A09] transition hover:bg-[#D8BC78]"><Code2 size={16} /> GitHub</a><a href="https://www.linkedin.com/in/firaolworku" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-3 text-sm text-white/80 transition hover:border-white/50"><BriefcaseBusiness size={16} /> LinkedIn</a></div></div>
         </section>
 
         <footer className="flex flex-col justify-between gap-3 border-t border-white/10 py-7 text-[11px] text-white/30 sm:flex-row"><span>© {new Date().getFullYear()} Firaol Worku. Built with intent.</span><span>Product · Technology · Human-centred systems</span></footer>
